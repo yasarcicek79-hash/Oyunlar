@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head><meta name="google-site-verification" content="mCAU4udt1oMzlNes1orlCdg5LJYLQW8MenMQV8FcqfE" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAZARFEN</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #243b55, #0f172a 75%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .menu-panel {
+      width: 100%;
+      max-width: 420px;
+      background: #f8fafc;
+      color: #111827;
+      border-radius: 26px;
+      padding: 24px 20px 26px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+      border: 3px solid #111827;
+    }
+    h1 {
+      text-align: center;
+      font-size: 36px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      margin-bottom: 20px;
+      transform: rotate(-3deg);
+      color: #0f172a;
+    }
+    .kart-listesi {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .oyun-kart {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: #111827;
+      background: #ffffff;
+      border: 3px solid #1f2937;
+      border-radius: 22px;
+      padding: 14px 16px;
+      min-height: 148px;
+      box-shadow: 0 7px 0 #1f2937;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .oyun-kart:active {
+      transform: translateY(5px);
+      box-shadow: 0 2px 0 #1f2937;
+    }
+    .kart-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .kart-tavuk {
+      flex-direction: row;
+      gap: 10px;
+    }
+    .kart-tavuk .kart-svg {
+      width: 56%;
+    }
+    .kart-baslik {
+      width: 44%;
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.2;
+      text-align: left;
+      color: #111827;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="menu-panel">
+    <h1>HAZARFEN</h1>
+
+    <div class="kart-listesi">
+      <a href="araba.html" class="oyun-kart" aria-label="Araba Oyunu">
+        <svg class="kart-svg" viewBox="0 0 360 135" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 116L342 104" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="96" cy="96" r="22" stroke="#1f2937" stroke-width="5" fill="#fff"/>
+          <circle cx="256" cy="100" r="17" stroke="#1f2937" stroke-width="5" fill="#fff"/>
+          <path d="M52 44H116M84 44L74 74" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+          <path d="M68 74C115 62 172 60 228 74L286 84L322 72L335 104L273 102C258 84 240 84 226 101L118 98C110 78 84 78 72 95L56 92Z" stroke="#1f2937" stroke-width="5" stroke-linejoin="round" fill="#f8fafc"/>
+          <circle cx="176" cy="58" r="16" stroke="#1f2937" stroke-width="5" fill="#fff"/>
+          <text x="218" y="54" fill="#1f2937" font-size="38" font-weight="800" font-family="system-ui, sans-serif">F1</text>
+        </svg>
+      </a>
+
+      <a href="tavuk.html" class="oyun-kart kart-tavuk" aria-label="Tavuk Savaşları">
+        <svg class="kart-svg" viewBox="0 0 220 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M74 26C72 14 84 12 88 22C94 12 108 15 104 29" stroke="#1f2937" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M48 76C48 42 74 26 102 26C124 26 136 42 136 64C136 86 122 100 96 100C68 100 48 92 48 76Z" stroke="#1f2937" stroke-width="5" fill="#fff"/>
+          <circle cx="106" cy="50" r="4.5" fill="#1f2937"/>
+          <path d="M135 52L174 62L135 72Z" stroke="#1f2937" stroke-width="4.5" stroke-linejoin="round" fill="#fff"/>
+          <path d="M126 69H208V79H156L151 92H141L145 79H126Z" stroke="#1f2937" stroke-width="4.5" stroke-linejoin="round" fill="#fff"/>
+          <path d="M84 100V122M75 122H93M108 99V120M100 120H116" stroke="#1f2937" stroke-width="4.5" stroke-linecap="round"/>
+        </svg>
+        <span class="kart-baslik">tavuk savaşları</span>
+      </a>
+    </div>
+  </main>
+
+</body>
+</html>
