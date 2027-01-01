@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head><meta name="google-site-verification" content="mCAU4udt1oMzlNes1orlCdg5LJYLQW8MenMQV8FcqfE" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oyunlar Menüsü</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #141e30, #243b55);
+      color: #fff;
+      
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    h1 {
+      margin-bottom: 30px;
+      font-size: 28px;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+    .oyun-listesi {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      width: 100%;
+      max-width: 400px;
+    }
+    .oyun-kart {
+      display: block;
+      text-decoration: none;
+      color: #fff;
+      padding: 24px 20px;
+      border-radius: 16px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+    }
+    .oyun-kart:active {
+      transform: scale(0.96);
+    }
+    .araba {
+      background: linear-gradient(135deg, #e52d27, #b31217);
+    }
+    .tavuk {
+      background: linear-gradient(135deg, #f7971e, #ffd200);
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎮 Oyun Seç</h1>
+
+  <div class="oyun-listesi">
+    <a href="araba.html" class="oyun-kart araba">
+      🏎️ Araba Oyunu
+    </a>
+
+    <a href="tavuk.html" class="oyun-kart tavuk">
+      🐔 Tavuk Oyunu
+    </a>
+  </div>
+
+</body>
+</html>
